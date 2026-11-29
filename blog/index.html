@@ -66,8 +66,8 @@
 
     <!-- dynamic Markdown loading & parsing logic -->
     <script type="text/javascript">
-      // Load all blog posts dynamically
-      fetch('posts.json')
+      // Load all blog posts dynamically with cache-busting
+      fetch('posts.json?t=' + Date.now())
         .then(response => response.json())
         .then(posts => {
           const listContainer = document.getElementById('blog-posts-list');

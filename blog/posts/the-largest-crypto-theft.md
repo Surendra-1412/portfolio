@@ -11,7 +11,7 @@ Money without gatekeepers. Sovereign wealth without borders. A financial system 
 
 For over a decade, that promise inspired a generation of engineers, builders, and everyday citizens. And nowhere did that promise feel more tangible than on Binance Peer to Peer. On the surface, it felt like pure financial magic: two strangers across the world exchanging value directly, safeguarded by an escrow system, settling a trade in under sixty seconds.
 
-![Binance P2P Ecosystem Analysis](../../assets/binance_theft.jpg)
+![Binance P2P Ecosystem Analysis](../assets/binance_theft.jpg)
 
 Yet today, that very bridge has transformed into one of the most sophisticated, devastating cybercrime traps in global financial history. 
 
@@ -115,12 +115,12 @@ Code can be trustless. But the world it seeks to inhabit will never be. Until ex
 
 ## References
 
-1. TRM Labs 2026 Crypto Crime Report: Comprehensive empirical study analyzing illicit stablecoin transaction volumes, mule network typologies, and cross chain money laundering patterns. Available at [TRM Labs Report](https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report).
+1. TRM Labs 2026 Crypto Crime Report: Comprehensive empirical study analyzing illicit stablecoin transaction volumes, mule network typologies, and cross chain money laundering patterns. Available at [https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report](https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report).
 
-2. Indian Cyber Crime Coordination Centre and NCRP: Operational frameworks of the National Cyber Crime Reporting Portal, the 1930 emergency reporting protocol, and the Citizen Financial Cyber Fraud Reporting and Management System. Available at [National Cyber Crime Portal](https://cybercrime.gov.in).
+2. Indian Cyber Crime Coordination Centre and NCRP: Operational frameworks of the National Cyber Crime Reporting Portal, the 1930 emergency reporting protocol, and the Citizen Financial Cyber Fraud Reporting and Management System. Available at [https://cybercrime.gov.in](https://cybercrime.gov.in).
 
-3. Code of Criminal Procedure, 1973: Statutory analysis of Section 91 (Summons to produce document or other thing) and Section 102 (Power of police officer to seize certain property), alongside corresponding provisions under the Bharatiya Nagarik Suraksha Sanhita. Available at [India Code CrPC](https://www.indiacode.nic.in).
+3. Code of Criminal Procedure, 1973: Statutory analysis of Section 91 (Summons to produce document or other thing) and Section 102 (Power of police officer to seize certain property), alongside corresponding provisions under the Bharatiya Nagarik Suraksha Sanhita. Available at [https://www.indiacode.nic.in](https://www.indiacode.nic.in).
 
 4. Reddit Case Archive and Empirical Documentation: Longitudinal case studies, legal dossiers, and lien resolution proceedings documented across [r/CryptoIndia](https://www.reddit.com/r/CryptoIndia), [r/LegalAdviceIndia](https://www.reddit.com/r/LegalAdviceIndia), and [r/binance](https://www.reddit.com/r/binance).
 
-5. Binance Peer to Peer Platform Framework: Official documentation regarding off chain escrow reserve rules, dispute arbitration procedures, and third party payment prohibition clauses. Available at [Binance P2P Support](https://www.binance.com/en/support/faq).
+5. Binance Peer to Peer Platform Framework: Official documentation regarding off chain escrow reserve rules, dispute arbitration procedures, and third party payment prohibition clauses. Available at [https://www.binance.com/en/support/faq](https://www.binance.com/en/support/faq).

@@ -226,8 +226,8 @@
     const urlParams = new URLSearchParams(window.location.search);
     const postName = urlParams.get('post') || 'disaster-uav';
 
-    // 2. Fetch the corresponding markdown file from posts/
-    fetch(`posts/${postName}.md`)
+    // 2. Fetch the corresponding markdown file from posts/ with cache-busting
+    fetch(`posts/${encodeURIComponent(postName)}.md?t=${Date.now()}`)
       .then(response => {
         if (!response.ok) {
           throw new Error("Post not found");
@@ -264,8 +264,35 @@
         document.title = `${title} | Surendra Reddy`;
         document.getElementById('rendered-date').innerText = date;
 
+        // Ensure relative image paths normalize correctly
+        content = content.replace(/\.\.\/\.\.\/assets\//g, '../assets/');
+
+        // Configure marked options
+        if (typeof marked.setOptions === 'function') {
+          marked.setOptions({
+            gfm: true,
+            breaks: true
+          });
+        }
+
         // Parse Markdown to HTML using marked.js
-        document.getElementById('rendered-content').innerHTML = marked.parse(content);
+        const contentContainer = document.getElementById('rendered-content');
+        contentContainer.innerHTML = marked.parse(content);
+
+        // Ensure all external links open in a new tab and are clickable
+        contentContainer.querySelectorAll('a').forEach(link => {
+          link.setAttribute('target', '_blank');
+          link.setAttribute('rel', 'noopener noreferrer');
+        });
+
+        // Image fallback handler
+        contentContainer.querySelectorAll('img').forEach(img => {
+          img.onerror = function() {
+            if (this.src.indexOf('blog/assets/') === -1 && this.src.indexOf('/assets/') !== -1) {
+              this.src = '../assets/' + this.src.substring(this.src.lastIndexOf('/') + 1);
+            }
+          };
+        });
       })
       .catch(err => {
         document.getElementById('rendered-title').innerText = "Post Not Found";

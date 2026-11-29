@@ -202,8 +202,8 @@
         localStorage.setItem('theme', newTheme);
       });
 
-      // Load blog posts dynamically
-      fetch('blog/posts.json')
+      // Load blog posts dynamically with cache-busting
+      fetch('blog/posts.json?t=' + Date.now())
         .then(response => response.json())
         .then(posts => {
           const listContainer = document.getElementById('home-blog-list');
