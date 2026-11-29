@@ -11,7 +11,7 @@ Money without gatekeepers. Sovereign wealth without borders. A financial system 
 
 For over a decade, that promise inspired a generation of engineers, builders, and everyday citizens. And nowhere did that promise feel more tangible than on Binance Peer to Peer. On the surface, it felt like pure financial magic: two strangers across the world exchanging value directly, safeguarded by an escrow system, settling a trade in under sixty seconds.
 
-![Binance P2P Ecosystem Analysis](../../assets/binance_logo.svg)
+![Binance P2P Ecosystem Analysis](../../assets/binance_theft.jpg)
 
 Yet today, that very bridge has transformed into one of the most sophisticated, devastating cybercrime traps in global financial history. 
 
@@ -89,7 +89,7 @@ The syndicate understood this legal asymmetry from day one: they weaponized the 
 
 This phenomenon is not an isolated series of unfortunate events or petty retail theft. It is an organized, transnational criminal industry.
 
-According to the comprehensive findings published in the TRM Labs 2026 Crypto Crime Report, available at https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report, the global landscape of illicit digital asset transactions has undergone a profound structural shift:
+According to the comprehensive findings published in the [TRM Labs 2026 Crypto Crime Report](https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report), the global landscape of illicit digital asset transactions has undergone a profound structural shift:
 
 1. Over 34 Billion Dollars in Illicit Volume: While direct protocol exploits and decentralized smart contract hacks have declined due to improved code audits and real time transaction monitoring, fraud, investment scams, and money laundering syndicates have surged to historic highs.
 
@@ -113,14 +113,14 @@ The moment a digital asset interacts with a bank, an ATM, or an everyday merchan
 
 Code can be trustless. But the world it seeks to inhabit will never be. Until exchanges design cryptographically authenticated, API level bridges that verify identity and fund provenance before escrow can ever be released, peer to peer crypto trading will remain what it is today: a technological miracle resting atop a legal landmine.
 
-## References and Verified Sources
+## References
 
-1. TRM Labs 2026 Crypto Crime Report: Comprehensive empirical study analyzing illicit stablecoin transaction volumes, mule network typologies, and cross chain money laundering patterns. Full report: https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report
+1. TRM Labs 2026 Crypto Crime Report: Comprehensive empirical study analyzing illicit stablecoin transaction volumes, mule network typologies, and cross chain money laundering patterns. Available at [TRM Labs Report](https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report).
 
-2. Indian Cyber Crime Coordination Centre and NCRP: Operational frameworks of the National Cyber Crime Reporting Portal, the 1930 emergency reporting protocol, and the Citizen Financial Cyber Fraud Reporting and Management System.
+2. Indian Cyber Crime Coordination Centre and NCRP: Operational frameworks of the National Cyber Crime Reporting Portal, the 1930 emergency reporting protocol, and the Citizen Financial Cyber Fraud Reporting and Management System. Available at [National Cyber Crime Portal](https://cybercrime.gov.in).
 
-3. Code of Criminal Procedure, 1973: Statutory analysis of Section 91 (Summons to produce document or other thing) and Section 102 (Power of police officer to seize certain property), alongside corresponding provisions under the Bharatiya Nagarik Suraksha Sanhita.
+3. Code of Criminal Procedure, 1973: Statutory analysis of Section 91 (Summons to produce document or other thing) and Section 102 (Power of police officer to seize certain property), alongside corresponding provisions under the Bharatiya Nagarik Suraksha Sanhita. Available at [India Code CrPC](https://www.indiacode.nic.in).
 
-4. Reddit Case Archive and Empirical Documentation: Longitudinal case studies, legal dossiers, and lien resolution proceedings documented across r/CryptoIndia, r/LegalAdviceIndia, and r/binance.
+4. Reddit Case Archive and Empirical Documentation: Longitudinal case studies, legal dossiers, and lien resolution proceedings documented across [r/CryptoIndia](https://www.reddit.com/r/CryptoIndia), [r/LegalAdviceIndia](https://www.reddit.com/r/LegalAdviceIndia), and [r/binance](https://www.reddit.com/r/binance).
 
-5. Binance Peer to Peer Platform Framework: Official documentation regarding off chain escrow reserve rules, dispute arbitration procedures, and third party payment prohibition clauses.
+5. Binance Peer to Peer Platform Framework: Official documentation regarding off chain escrow reserve rules, dispute arbitration procedures, and third party payment prohibition clauses. Available at [Binance P2P Support](https://www.binance.com/en/support/faq).
