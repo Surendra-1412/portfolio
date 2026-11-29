@@ -6,35 +6,35 @@
     --font-display: 'Outfit', 'Inter', sans-serif;
     --font-mono: 'SF Mono', ui-monospace, Monaco, monospace;
 
-    /* Light mode — premium cool-white / blue-gray theme */
-    --bg-color: #f6f9fc;
-    --bg-deep: #edf2f7;
-    --bg-section-color: rgba(255, 255, 255, 0.75);
+    /* Light mode — pure plain white clean theme */
+    --bg-color: #ffffff;
+    --bg-deep: #ffffff;
+    --bg-section-color: #ffffff;
     --text-color: #0f172a;
     --text-muted: #475569;
     --text-italic: #64748b;
     --accent-color: #2563eb;
-    --accent-glow: rgba(37, 99, 235, 0.18);
+    --accent-glow: rgba(37, 99, 235, 0.12);
     --border-color: rgba(15, 23, 42, 0.08);
     --border-subtle: rgba(15, 23, 42, 0.04);
-    --timeline-line: #cbd5e1;
-    --card-bg: rgba(255, 255, 255, 0.86);
+    --timeline-line: #e2e8f0;
+    --card-bg: #ffffff;
     --card-border: rgba(15, 23, 42, 0.08);
-    --card-glow: rgba(37, 99, 235, 0.06);
+    --card-glow: rgba(0, 0, 0, 0.04);
     --pub-venue-color: #2563eb;
     --hr-gradient-start: rgba(15, 23, 42, 0);
-    --hr-gradient-mid: rgba(15, 23, 42, 0.12);
+    --hr-gradient-mid: rgba(15, 23, 42, 0.10);
     --hr-gradient-end: rgba(15, 23, 42, 0);
-    --toggle-bg: rgba(255, 255, 255, 0.9);
+    --toggle-bg: #f8fafc;
     --toggle-color: #0f172a;
-    --toggle-hover-bg: #ffffff;
+    --toggle-hover-bg: #f1f5f9;
     --link-color: #64748b;
-    /* Aurora blobs for light mode — strong blue/indigo tint */
-    --blob-1-color: rgba(99, 140, 255, 0.52);
-    --blob-2-color: rgba(147, 112, 255, 0.40);
-    --blob-3-color: rgba(80, 210, 180, 0.30);
-    --blob-4-color: rgba(255, 180, 150, 0.24);
-    --mesh-opacity: 0.022;
+    /* Aurora blobs for light mode — plain white (no blue hue or tints) */
+    --blob-1-color: transparent;
+    --blob-2-color: transparent;
+    --blob-3-color: transparent;
+    --blob-4-color: transparent;
+    --mesh-opacity: 0;
 }
 
 [data-theme="dark"] {
@@ -111,6 +111,15 @@ body {
     /* Base gradient behind blobs */
     background: radial-gradient(ellipse 120% 80% at 50% -10%, var(--bg-deep) 0%, var(--bg-color) 60%);
     transition: background-color 0.8s ease;
+}
+
+/* In light / white mode, force a completely plain white background with zero blue hue or colored blobs */
+:root:not([data-theme="dark"]) .bg-canvas {
+    background: #ffffff !important;
+}
+
+:root:not([data-theme="dark"]) .bg-blob {
+    display: none !important;
 }
 
 /* Aurora blob base */
