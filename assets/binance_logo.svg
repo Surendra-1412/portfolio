@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="auto">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e11" />
+      <stop offset="50%" stop-color="#181a20" />
+      <stop offset="100%" stop-color="#0e1217" />
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#f0b90b" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#f0b90b" stop-opacity="0" />
+    </radialGradient>
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="600" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="600" rx="16" fill="url(#goldGlow)" />
+  <rect width="1200" height="600" rx="16" fill="none" stroke="#2b313a" stroke-width="2" />
+
+  <!-- Binance Brand Icon & Wordmark -->
+  <g transform="translate(600, 230)" filter="url(#subtleShadow)">
+    <!-- Iconic Binance Symbol scaled and centered at (0, 0) -->
+    <g transform="translate(-75, -75) scale(1.2)" fill="#F0B90B">
+      <path d="M62.5 0L87.5 25L62.5 50L37.5 25L62.5 0Z" />
+      <path d="M0 62.5L25 37.5L50 62.5L25 87.5L0 62.5Z" />
+      <path d="M125 62.5L100 37.5L75 62.5L100 87.5L125 62.5Z" />
+      <path d="M62.5 125L37.5 100L62.5 75L87.5 100L62.5 125Z" />
+      <path d="M62.5 35.355L89.645 62.5L62.5 89.645L35.355 62.5L62.5 35.355ZM62.5 49.497L49.497 62.5L62.5 75.503L75.503 62.5L62.5 49.497Z" />
+    </g>
+  </g>
+
+  <!-- Typography -->
+  <text x="600" y="380" font-family="'Inter', -apple-system, system-ui, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" letter-spacing="8" text-anchor="middle">BINANCE</text>
+  <text x="600" y="425" font-family="'Inter', -apple-system, system-ui, sans-serif" font-size="18" font-weight="500" fill="#848E9C" letter-spacing="4" text-anchor="middle">PEER-TO-PEER (P2P) ECOSYSTEM ANALYSIS</text>
+</svg>
