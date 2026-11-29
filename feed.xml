@@ -6,18 +6,18 @@
     <description>Thoughts about programming, robotics, and whatever else is on my mind</description>
     <language>en-us</language>
     <atom:link href="https://surendrareddy.in/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 17:23:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:28:00 +0530</lastBuildDate>
     <item>
-      <title>the largest crypto theft(my take)</title>
-      <link>https://surendrareddy.in/blog/view.html?post=the-largest-crypto-theft</link>
-      <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=the-largest-crypto-theft</guid>
+      <title>The Largest Crypto Theft (my take)</title>
+      <link>https://surendrareddy.in/blog/?post=the-largest-crypto-theft</link>
+      <guid isPermaLink="true">https://surendrareddy.in/blog/?post=the-largest-crypto-theft</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0530</pubDate>
-      <description><![CDATA[An investigation into the triangle fraud and cyber cell bank freezes paralyzing peer to peer crypto traders, backed by TRM Labs on chain forensic data and real world case studies.]]></description>
+      <description><![CDATA[Blockchain intelligence firm TRM Labs traced about $6.36 billion leaving Binance wallets across ten blockchains, most of it in roughly 20 minutes.]]></description>
     </item>
     <item>
       <title>Disaster Management UAV</title>
-      <link>https://surendrareddy.in/blog/view.html?post=disaster-uav</link>
-      <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=disaster-uav</guid>
+      <link>https://surendrareddy.in/blog/?post=disaster-uav</link>
+      <guid isPermaLink="true">https://surendrareddy.in/blog/?post=disaster-uav</guid>
       <pubDate>Fri, 20 Mar 2026 00:00:00 +0530</pubDate>
       <description><![CDATA[As project lead, I directed the development of a highstability hexacopter for environmental intelligence in hazardous zones. Created for our Design Realisation Practice, the drone integrates a carbonfiber frame, a Pixhawk 4 autopilot, and an ESP32 sensor node to monitor...]]></description>
     </item>
