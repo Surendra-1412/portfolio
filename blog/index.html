@@ -3,17 +3,137 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Blog | Surendra Reddy</title>
+    <title id="page-title">Blog | Surendra Reddy</title>
     <!-- Import Google Fonts for premium HD feel -->
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Main styles -->
-    <link rel="stylesheet" type="text/css" href="../style.css?v=1.1">
+    <link rel="stylesheet" type="text/css" href="../style.css?v=1.2">
+    <!-- Marked.js Markdown Parser CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script>
       (function() {
         const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         document.documentElement.setAttribute('data-theme', theme);
       })();
     </script>
+    <style>
+      /* Post specific layout styling matching view.html */
+      .post-container {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 140px 24px 100px;
+        position: relative;
+        z-index: 1;
+      }
+
+      @media (min-width: 641px) {
+        .post-container {
+          padding: 160px 32px 100px;
+        }
+      }
+
+      .post-back {
+        font-size: 14px;
+        color: var(--text-muted);
+        margin-bottom: 40px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .post-back:hover {
+        color: var(--text-color);
+        opacity: 1;
+      }
+
+      .post-header {
+        margin-bottom: 40px;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 20px;
+      }
+
+      .post-title {
+        font-family: 'Instrument Serif', Georgia, serif;
+        font-size: 3rem;
+        font-weight: 400;
+        font-style: italic;
+        margin-bottom: 12px;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+        color: var(--text-color);
+      }
+
+      @media (max-width: 640px) {
+        .post-title {
+          font-size: 2.25rem;
+        }
+      }
+
+      .post-date {
+        font-size: 13px;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin: 0;
+      }
+
+      .post-content {
+        color: var(--text-color);
+      }
+
+      .post-content p {
+        margin-bottom: 24px;
+        line-height: 1.75;
+      }
+
+      .post-content h2,
+      .post-content h3 {
+        font-family: 'Instrument Serif', Georgia, serif;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+        color: var(--text-color);
+        margin-top: 40px;
+        margin-bottom: 16px;
+        line-height: 1.25;
+      }
+
+      .post-content h2 {
+        font-size: 1.8rem;
+      }
+
+      .post-content h3 {
+        font-size: 1.4rem;
+      }
+
+      .post-content ul,
+      .post-content ol {
+        margin-bottom: 24px;
+        padding-left: 24px;
+      }
+
+      .post-content li {
+        margin-bottom: 8px;
+      }
+
+      .post-content a {
+        color: var(--accent-color) !important;
+        text-decoration: underline !important;
+        text-underline-offset: 3px;
+        font-weight: 500;
+        transition: opacity 0.2s ease;
+      }
+
+      .post-content a:hover {
+        opacity: 0.8;
+      }
+
+      .post-content img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin: 24px 0;
+        border: 1px solid var(--card-border);
+      }
+    </style>
   </head>
   <body>
 
@@ -28,7 +148,7 @@
 
     <!-- Navigation Header -->
     <header class="site-header">
-      <a href="../index.html" class="header-logo">surendra reddy</a>
+      <a href="../" class="header-logo">surendra reddy</a>
       <div class="header-actions">
         <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
           <!-- Sun icon -->
@@ -51,8 +171,21 @@
       </div>
     </header>
 
-    <div class="blog-container">
-      <a href="../index.html" class="back">&larr; back home</a>
+    <!-- Post Viewer Mode Container -->
+    <div class="post-container" id="post-view-wrapper" style="display: none;">
+      <a href="./" class="post-back">&larr; all posts</a>
+      <header class="post-header">
+        <h1 class="post-title" id="rendered-title">Loading...</h1>
+        <p class="post-date" id="rendered-date"></p>
+      </header>
+      <article class="post-content" id="rendered-content">
+        <p>Loading blog content...</p>
+      </article>
+    </div>
+
+    <!-- Blog List Mode Container -->
+    <div class="blog-container" id="blog-list-wrapper">
+      <a href="../" class="back">&larr; back home</a>
       
       <div class="blog-header">
         <h1 class="blog-title">Blog</h1>
@@ -64,43 +197,116 @@
       </div>
     </div>
 
-    <!-- dynamic Markdown loading & parsing logic -->
+    <!-- Dynamic Loading Logic -->
     <script type="text/javascript">
-      // Load all blog posts dynamically with cache-busting
-      fetch('posts.json?t=' + Date.now())
-        .then(response => response.json())
-        .then(posts => {
-          const listContainer = document.getElementById('blog-posts-list');
-          if (!posts || posts.length === 0) {
-            listContainer.innerHTML = '<p>No posts published yet.</p>';
-            return;
-          }
-          listContainer.innerHTML = '';
-          posts.forEach(post => {
-            const article = document.createElement('article');
-            article.className = 'blog-post';
-            article.innerHTML = `
-              <p class="blog-date">${post.date}</p>
-              <h2>
-                <a href="view.html?post=${post.id}">${post.title}</a>
-              </h2>
-            `;
-            listContainer.appendChild(article);
+      // Clean URL: Strip /index.html from URL bar
+      (function cleanUrl() {
+        if (window.location.pathname.endsWith('/index.html')) {
+          const clean = window.location.pathname.replace(/\/index\.html$/, '/') + window.location.search + window.location.hash;
+          window.history.replaceState(null, '', clean);
+        }
+      })();
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const postName = urlParams.get('post');
+
+      if (postName) {
+        // Show post viewer mode
+        document.getElementById('blog-list-wrapper').style.display = 'none';
+        document.getElementById('post-view-wrapper').style.display = 'block';
+
+        fetch(`posts/${encodeURIComponent(postName)}.md?t=${Date.now()}`)
+          .then(res => {
+            if (!res.ok) throw new Error("Post not found");
+            return res.text();
+          })
+          .then(markdown => {
+            let title = "Blog Post";
+            let date = "";
+            let content = markdown;
+
+            if (markdown.startsWith("---")) {
+              const parts = markdown.split("---");
+              if (parts.length >= 3) {
+                const yaml = parts[1];
+                content = parts.slice(2).join("---");
+                for (let line of yaml.split("\n")) {
+                  const sep = line.indexOf(":");
+                  if (sep !== -1) {
+                    const key = line.slice(0, sep).trim().toLowerCase();
+                    const val = line.slice(sep + 1).trim().replace(/^["']|["']$/g, '');
+                    if (key === "title") title = val;
+                    if (key === "date") date = val;
+                  }
+                }
+              }
+            }
+
+            document.getElementById('rendered-title').innerText = title;
+            document.title = `${title} | Surendra Reddy`;
+            document.getElementById('rendered-date').innerText = date;
+
+            // Normalize image paths
+            content = content.replace(/\.\.\/\.\.\/assets\//g, '../assets/');
+
+            if (typeof marked.setOptions === 'function') {
+              marked.setOptions({ gfm: true, breaks: true });
+            }
+
+            const container = document.getElementById('rendered-content');
+            container.innerHTML = marked.parse(content);
+
+            container.querySelectorAll('a').forEach(a => {
+              a.setAttribute('target', '_blank');
+              a.setAttribute('rel', 'noopener noreferrer');
+            });
+
+            container.querySelectorAll('img').forEach(img => {
+              img.onerror = function() {
+                if (this.src.indexOf('blog/assets/') === -1 && this.src.indexOf('/assets/') !== -1) {
+                  this.src = '../assets/' + this.src.substring(this.src.lastIndexOf('/') + 1);
+                }
+              };
+            });
+          })
+          .catch(err => {
+            document.getElementById('rendered-title').innerText = "Post Not Found";
+            document.getElementById('rendered-content').innerHTML = `<p>Sorry, the post <code>${postName}</code> could not be loaded.</p>`;
           });
-        })
-        .catch(err => {
-          console.error("Error loading blog posts:", err);
-          document.getElementById('blog-posts-list').innerHTML = '<p>Error loading blog posts.</p>';
-        });
+      } else {
+        // Show blog list mode
+        fetch('posts.json?t=' + Date.now())
+          .then(response => response.json())
+          .then(posts => {
+            const listContainer = document.getElementById('blog-posts-list');
+            if (!posts || posts.length === 0) {
+              listContainer.innerHTML = '<p>No posts published yet.</p>';
+              return;
+            }
+            listContainer.innerHTML = '';
+            posts.forEach(post => {
+              const article = document.createElement('article');
+              article.className = 'blog-post';
+              article.innerHTML = `
+                <p class="blog-date">${post.date}</p>
+                <h2>
+                  <a href="?post=${post.id}">${post.title}</a>
+                </h2>
+              `;
+              listContainer.appendChild(article);
+            });
+          })
+          .catch(err => {
+            console.error("Error loading blog posts:", err);
+            document.getElementById('blog-posts-list').innerHTML = '<p>Error loading blog posts.</p>';
+          });
+      }
 
       // Theme toggle trigger
       const toggleButton = document.getElementById('theme-toggle');
       toggleButton.addEventListener('click', () => {
         const currentTheme = document.documentElement.getAttribute('data-theme');
-        let newTheme = 'light';
-        if (currentTheme === 'light') {
-          newTheme = 'dark';
-        }
+        let newTheme = currentTheme === 'light' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', newTheme);
         localStorage.setItem('theme', newTheme);
       });
@@ -108,27 +314,16 @@
       // Smart header hide-on-scroll logic
       let lastScrollY = window.scrollY;
       const header = document.querySelector('.site-header');
-      const threshold = 5;
-
       window.addEventListener('scroll', () => {
         const currentScrollY = window.scrollY;
-        
-        // Ignore small movements
-        if (Math.abs(currentScrollY - lastScrollY) < threshold) {
-          return;
-        }
-        
+        if (Math.abs(currentScrollY - lastScrollY) < 5) return;
         if (currentScrollY <= 50) {
-          // Always show near the top
           header.classList.remove('header-hidden');
         } else if (currentScrollY > lastScrollY) {
-          // Scrolling down
           header.classList.add('header-hidden');
         } else {
-          // Scrolling up
           header.classList.remove('header-hidden');
         }
-        
         lastScrollY = currentScrollY;
       }, { passive: true });
     </script>

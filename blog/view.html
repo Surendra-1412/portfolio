@@ -183,7 +183,7 @@
 
   <!-- Navigation Header -->
   <header class="site-header">
-    <a href="../index.html" class="header-logo">surendra reddy</a>
+    <a href="../" class="header-logo">surendra reddy</a>
     <div class="header-actions">
       <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
         <!-- Sun icon -->
@@ -208,7 +208,7 @@
 
 
   <div class="post-container">
-    <a href="../index.html" class="post-back">&larr; back home</a>
+    <a href="../" class="post-back">&larr; back home</a>
 
     <header class="post-header">
       <h1 class="post-title" id="rendered-title">Loading...</h1>
@@ -222,7 +222,16 @@
 
   <!-- dynamic Markdown loading & parsing logic -->
   <script type="text/javascript">
-    // 1. Get post parameter from URL (e.g. view.html?post=disaster-uav)
+    // Clean URL: Strip view.html and index.html from address bar immediately
+    (function cleanAddressBar() {
+      let p = window.location.pathname;
+      if (p.endsWith('/view.html') || p.endsWith('/view')) {
+        let clean = p.replace(/\/view(\.html)?$/, '/') + window.location.search + window.location.hash;
+        window.history.replaceState(null, '', clean);
+      }
+    })();
+
+    // 1. Get post parameter from URL (e.g. ?post=disaster-uav)
     const urlParams = new URLSearchParams(window.location.search);
     const postName = urlParams.get('post') || 'disaster-uav';
 

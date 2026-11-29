@@ -38,35 +38,35 @@
 }
 
 [data-theme="dark"] {
-    /* Dark mode — deep space premium feel */
-    --bg-color: #08080a;
-    --bg-deep: #050507;
-    --bg-section-color: rgba(18, 18, 22, 0.65);
+    /* Dark mode — deep pure obsidian luxury feel */
+    --bg-color: #000000;
+    --bg-deep: #000000;
+    --bg-section-color: rgba(8, 8, 10, 0.75);
     --text-color: #f0eeeb;
     --text-muted: #8a8785;
     --text-italic: #6b6865;
     --accent-color: #60a5fa;
-    --accent-glow: rgba(96, 165, 250, 0.22);
+    --accent-glow: rgba(96, 165, 250, 0.18);
     --border-color: rgba(240, 238, 235, 0.08);
     --border-subtle: rgba(240, 238, 235, 0.04);
-    --timeline-line: #2e2e36;
-    --card-bg: rgba(18, 18, 24, 0.72);
+    --timeline-line: #1a1a20;
+    --card-bg: rgba(8, 8, 12, 0.85);
     --card-border: rgba(240, 238, 235, 0.08);
-    --card-glow: rgba(96, 165, 250, 0.08);
+    --card-glow: rgba(96, 165, 250, 0.05);
     --pub-venue-color: #60a5fa;
     --hr-gradient-start: rgba(240, 238, 235, 0);
-    --hr-gradient-mid: rgba(240, 238, 235, 0.15);
+    --hr-gradient-mid: rgba(240, 238, 235, 0.12);
     --hr-gradient-end: rgba(240, 238, 235, 0);
-    --toggle-bg: rgba(22, 22, 28, 0.90);
+    --toggle-bg: rgba(12, 12, 16, 0.90);
     --toggle-color: #f0eeeb;
-    --toggle-hover-bg: #1a1a22;
+    --toggle-hover-bg: #16161c;
     --link-color: #6b6865;
-    /* Aurora blobs for dark mode */
-    --blob-1-color: rgba(59, 80, 180, 0.22);
-    --blob-2-color: rgba(100, 50, 180, 0.18);
-    --blob-3-color: rgba(20, 120, 100, 0.15);
-    --blob-4-color: rgba(180, 60, 80, 0.10);
-    --mesh-opacity: 0.045;
+    /* Aurora blobs for dark mode — ultra-subtle deep nebula ambience */
+    --blob-1-color: rgba(25, 40, 100, 0.06);
+    --blob-2-color: rgba(45, 20, 90, 0.05);
+    --blob-3-color: rgba(10, 40, 35, 0.04);
+    --blob-4-color: rgba(60, 20, 30, 0.03);
+    --mesh-opacity: 0.025;
 }
 
 /* Global Transition for Smooth Theme Switching */

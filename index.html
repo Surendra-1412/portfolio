@@ -130,7 +130,7 @@
         <div class="ctitle">projects</div>
         <div class="row" id="projects-grid">
           <!-- Project Card 1 (Disaster UAV) -->
-          <a href="blog/view.html?post=disaster-uav" class="card project-card-custom">
+          <a href="blog/?post=disaster-uav" class="card project-card-custom">
             <div class="img-container">
               <div class="uav-carousel">
                 <div class="carousel-slides">
@@ -165,7 +165,7 @@
         </div>
         
         <div style="margin-top: 25px; text-align: left;">
-          <a href="blog/index.html" class="view-all-blogs-link" style="font-weight: 500; color: var(--accent-color);">view all posts &rarr;</a>
+          <a href="blog/" class="view-all-blogs-link" style="font-weight: 500; color: var(--accent-color);">view all posts &rarr;</a>
         </div>
       </div>
     </div>
@@ -176,6 +176,12 @@
 
     <!-- email reveal decryption script -->
     <script type="text/javascript">
+      // Clean URL: Strip /index.html from the address bar
+      if (window.location.pathname.endsWith('/index.html')) {
+        const cleanPath = window.location.pathname.replace(/\/index\.html$/, '/') + window.location.search + window.location.hash;
+        window.history.replaceState(null, '', cleanPath);
+      }
+
       const rot13 = (message) => {
         const alpha = 'abcdefghijklmnopqrstuvwxyzabcdefghijklmABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLM';
         return message.replace(/[a-z]/gi, letter => alpha[alpha.indexOf(letter) + 13]);
@@ -219,7 +225,7 @@
             article.innerHTML = `
               <p class="blog-date-custom">${post.date}</p>
               <h3>
-                <a href="blog/view.html?post=${post.id}">${post.title}</a>
+                <a href="blog/?post=${post.id}">${post.title}</a>
               </h3>
             `;
             listContainer.appendChild(article);
