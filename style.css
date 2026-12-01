@@ -391,10 +391,18 @@ h2 {
     box-shadow: none;
 }
 .iico {
-    width: 32px;
-    height: 32px;
+    display: block;
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
     color: var(--link-color);
     transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+}
+#dico a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
 }
 .iico:hover {
     transform: scale(1.1);
@@ -465,8 +473,8 @@ h2 {
       gap: 10px;
     }
     #dhead .iico {
-      width: 24px;
-      height: 24px;
+      width: 27px;
+      height: 27px;
     }
 }
 /* Brand Colors on Hover/Active */
