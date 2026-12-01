@@ -7,11 +7,11 @@
     <!-- Import Google Fonts & LaTeX Computer Modern Web Font -->
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css">
-    <link rel="stylesheet" type="text/css" href="style.css?v=1.5">
+    <link rel="stylesheet" type="text/css" href="style.css?v=1.6">
     <script>
-      // Immediately set theme based on user's preference to prevent flash of light theme
+      // Always default to light (creamish) mode unless the user explicitly toggled theme
       (function() {
-        const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        const theme = localStorage.getItem('theme') || 'light';
         document.documentElement.setAttribute('data-theme', theme);
       })();
     </script>
@@ -52,7 +52,7 @@
 
       <div class="row">
         <div id="dpic">
-          <img src="assets/profile.jpg" class="ppic" alt="Surendra Reddy's Profile Picture" />
+          <img src="assets/profile.jpg?v=2" class="ppic" alt="Surendra Reddy's Profile Picture" />
         </div>
         <div id="ddesc">
           <h1>Surendra <span class="name-last">Reddy</span></h1>

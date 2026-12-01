@@ -8,30 +8,30 @@
     --font-mono: 'Computer Modern Typewriter', 'SF Mono', ui-monospace, Monaco, monospace;
     --font-name: 'Instrument Serif', Georgia, serif;
 
-    /* Light mode — pure plain white clean theme */
-    --bg-color: #ffffff;
-    --bg-deep: #ffffff;
-    --bg-section-color: #ffffff;
-    --text-color: #0f172a;
-    --text-muted: #475569;
-    --text-italic: #64748b;
+    /* Light mode — warm archival creamish paper theme */
+    --bg-color: #fbf9f3;
+    --bg-deep: #fbf9f3;
+    --bg-section-color: #fbf9f3;
+    --text-color: #1c1917;
+    --text-muted: #57534e;
+    --text-italic: #78716c;
     --accent-color: #2563eb;
     --accent-glow: rgba(37, 99, 235, 0.12);
-    --border-color: rgba(15, 23, 42, 0.08);
-    --border-subtle: rgba(15, 23, 42, 0.04);
-    --timeline-line: #e2e8f0;
-    --card-bg: #ffffff;
-    --card-border: rgba(15, 23, 42, 0.08);
+    --border-color: rgba(28, 25, 23, 0.09);
+    --border-subtle: rgba(28, 25, 23, 0.05);
+    --timeline-line: #d6d3cd;
+    --card-bg: #fffdf8;
+    --card-border: rgba(28, 25, 23, 0.09);
     --card-glow: rgba(0, 0, 0, 0.04);
     --pub-venue-color: #2563eb;
-    --hr-gradient-start: rgba(15, 23, 42, 0);
-    --hr-gradient-mid: rgba(15, 23, 42, 0.10);
-    --hr-gradient-end: rgba(15, 23, 42, 0);
-    --toggle-bg: #f8fafc;
-    --toggle-color: #0f172a;
-    --toggle-hover-bg: #f1f5f9;
-    --link-color: #64748b;
-    /* Aurora blobs for light mode — plain white (no blue hue or tints) */
+    --hr-gradient-start: rgba(28, 25, 23, 0);
+    --hr-gradient-mid: rgba(28, 25, 23, 0.12);
+    --hr-gradient-end: rgba(28, 25, 23, 0);
+    --toggle-bg: #f5f1e8;
+    --toggle-color: #1c1917;
+    --toggle-hover-bg: #ede7da;
+    --link-color: #57534e;
+    /* Aurora blobs for light mode — clean cream paper (no blue hue or tints) */
     --blob-1-color: transparent;
     --blob-2-color: transparent;
     --blob-3-color: transparent;
@@ -115,9 +115,9 @@ body {
     transition: background-color 0.8s ease;
 }
 
-/* In light / white mode, force a completely plain white background with zero blue hue or colored blobs */
+/* In light / white mode, force a clean creamish paper background with zero blue hue or colored blobs */
 :root:not([data-theme="dark"]) .bg-canvas {
-    background: #ffffff !important;
+    background: #fbf9f3 !important;
 }
 
 :root:not([data-theme="dark"]) .bg-blob {
@@ -374,9 +374,9 @@ h2 {
     height: 244px;
     object-fit: cover;
     border-radius: 50%;
-    border: 2px solid var(--card-border);
+    border: 2px solid rgba(200, 45, 45, 0.55);
     box-shadow:
-        0 0 0 6px var(--accent-glow),
+        0 0 0 6px rgba(210, 45, 45, 0.22),
         0 8px 32px rgba(0,0,0,0.14),
         0 2px 8px rgba(0,0,0,0.08);
     transition: box-shadow 0.4s ease, transform 0.4s ease;
@@ -384,7 +384,7 @@ h2 {
 #dpic img:hover {
     transform: scale(1.025);
     box-shadow:
-        0 0 0 8px var(--accent-glow),
+        0 0 0 8px rgba(210, 45, 45, 0.32),
         0 16px 48px rgba(0,0,0,0.18),
         0 4px 12px rgba(0,0,0,0.10);
 }
@@ -399,38 +399,38 @@ h2 {
 }
 @media (max-width: 991px) {
     #dhead {
-      padding-top: 56px;
+      padding-top: 52px;
     }
     #dhead .row {
       display: flex !important;
       flex-direction: row;
       flex-wrap: nowrap;
       align-items: center;
-      justify-content: space-between;
-      gap: 16px;
+      justify-content: center;
+      gap: 20px;
     }
     #dpic {
       flex: 0 0 auto;
       text-align: left;
     }
     #dpic img {
-      width: 88px;
-      height: 88px;
+      width: 96px;
+      height: 96px;
       display: block;
     }
     #ddesc {
-      flex: 1 1 auto;
+      flex: 0 1 auto;
       min-width: 0;
       padding-top: 0;
       padding-left: 0;
-      text-align: right;
+      text-align: left;
     }
     #ddesc h1 {
       font-family: 'Instrument Serif', Georgia, serif;
       font-style: italic;
       font-weight: 400;
-      font-size: 2.6rem;
-      line-height: 0.98;
+      font-size: 2.5rem;
+      line-height: 0.96;
       margin-bottom: 4px;
     }
     #ddesc h1 .name-last {
@@ -438,17 +438,17 @@ h2 {
     }
     #ddesc h2 {
       margin-bottom: 10px;
-      text-align: right;
+      text-align: left;
     }
     #dico {
       display: flex;
       align-items: center;
-      justify-content: flex-end !important;
-      gap: 6px;
+      justify-content: flex-start !important;
+      gap: 8px;
     }
     #dhead .iico {
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
     }
 }
 /* Brand Colors on Hover/Active */
@@ -868,7 +868,7 @@ hr {
 }
 @media (max-width: 991px) {
     #dico {
-        justify-content: flex-end;
+        justify-content: flex-start;
     }
 }
 
