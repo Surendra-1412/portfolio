@@ -91,9 +91,9 @@ body {
     margin: 0;
     padding: 0;
     background-color: var(--bg-color);
-    font-family: var(--font-sans);
-    font-size: 16px;
-    line-height: 1.65;
+    font-family: var(--font-serif);
+    font-size: 17px;
+    line-height: 1.62;
     color: var(--text-color);
     /* Crisp subpixel text */
     -webkit-font-smoothing: antialiased;
@@ -336,7 +336,7 @@ h2 {
     -webkit-font-smoothing: antialiased;
 }
 #ddesc h1 {
-    font-family: var(--font-name);
+    font-family: 'Instrument Serif', Georgia, serif;
     font-style: italic;
     font-size: 3.8rem;
     font-weight: 400;
@@ -372,6 +372,7 @@ h2 {
 #dpic img {
     width: 244px;
     height: 244px;
+    object-fit: cover;
     border-radius: 50%;
     border: 2px solid var(--card-border);
     box-shadow:
@@ -397,30 +398,39 @@ h2 {
     transform: scale(1.1);
 }
 @media (max-width: 991px) {
+    #dhead {
+      padding-top: 56px;
+    }
     #dhead .row {
-      display: flex;
+      display: flex !important;
+      flex-direction: row;
       flex-wrap: nowrap;
       align-items: center;
-      gap: 18px;
+      justify-content: space-between;
+      gap: 16px;
     }
     #dpic {
       flex: 0 0 auto;
       text-align: left;
     }
     #dpic img {
-      width: 92px;
-      height: 92px;
+      width: 88px;
+      height: 88px;
+      display: block;
     }
     #ddesc {
-      flex: 1 1 0;
+      flex: 1 1 auto;
       min-width: 0;
       padding-top: 0;
       padding-left: 0;
-      text-align: left;
+      text-align: right;
     }
     #ddesc h1 {
-      font-size: 2.35rem;
-      line-height: 1.02;
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 2.6rem;
+      line-height: 0.98;
       margin-bottom: 4px;
     }
     #ddesc h1 .name-last {
@@ -428,15 +438,17 @@ h2 {
     }
     #ddesc h2 {
       margin-bottom: 10px;
+      text-align: right;
     }
     #dico {
       display: flex;
       align-items: center;
-      gap: 4px;
+      justify-content: flex-end !important;
+      gap: 6px;
     }
     #dhead .iico {
-      width: 30px;
-      height: 30px;
+      width: 28px;
+      height: 28px;
     }
 }
 /* Brand Colors on Hover/Active */
@@ -742,11 +754,11 @@ hr {
 }
 .project-card-custom .project-title {
     font-family: var(--font-serif);
-    font-size: 2rem;
-    font-weight: 400;
-    font-style: italic;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
+    font-size: 1.85rem;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
     margin-bottom: 16px;
     color: var(--text-color);
     -webkit-font-smoothing: antialiased;
@@ -856,7 +868,7 @@ hr {
 }
 @media (max-width: 991px) {
     #dico {
-        justify-content: center;
+        justify-content: flex-end;
     }
 }
 
