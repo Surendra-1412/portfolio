@@ -1,10 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css');
 
 :root {
-    --font-serif: 'Instrument Serif', Georgia, serif;
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-    --font-display: 'Outfit', 'Inter', sans-serif;
-    --font-mono: 'SF Mono', ui-monospace, Monaco, monospace;
+    --font-serif: 'Computer Modern Serif', 'Latin Modern Roman', Georgia, serif;
+    --font-sans: 'Computer Modern Serif', 'Latin Modern Roman', Georgia, serif;
+    --font-display: 'Computer Modern Serif', 'Latin Modern Roman', Georgia, serif;
+    --font-mono: 'Computer Modern Typewriter', 'SF Mono', ui-monospace, Monaco, monospace;
+    --font-name: 'Instrument Serif', Georgia, serif;
 
     /* Light mode — pure plain white clean theme */
     --bg-color: #ffffff;
@@ -314,21 +316,10 @@ a:hover {
     padding-left: 20px;
     grid-column: span 6;
 }
-@media (max-width: 991px) {
-    #dpic {
-      grid-column: span 12;
-      text-align: center;
-    }
-    #ddesc {
-      grid-column: span 12;
-      padding-top: 20px;
-      text-align: center;
-    }
-}
 h1 {
     font-family: var(--font-serif);
-    font-size: 3rem;
-    font-weight: 400;
+    font-size: 2.4rem;
+    font-weight: 700;
     padding: 0;
     margin: 0;
     /* HD text: prevent blurry text at high DPI */
@@ -337,15 +328,15 @@ h1 {
 }
 h2 {
     font-family: var(--font-serif);
-    font-weight: 400;
+    font-weight: 700;
     color: var(--text-muted);
-    font-size: 1.625rem;
+    font-size: 1.5rem;
     padding: 0;
     margin: 5px 0 10px 0;
     -webkit-font-smoothing: antialiased;
 }
 #ddesc h1 {
-    font-family: var(--font-serif);
+    font-family: var(--font-name);
     font-style: italic;
     font-size: 3.8rem;
     font-weight: 400;
@@ -358,19 +349,19 @@ h2 {
     text-rendering: geometricPrecision;
 }
 #ddesc h2 {
-    font-family: var(--font-sans);
+    font-family: var(--font-serif);
     font-style: normal;
     color: var(--text-muted);
-    font-size: 14.5px;
-    margin-bottom: 28px;
+    font-size: 16px;
+    margin-bottom: 24px;
     font-weight: 400;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.04em;
     text-transform: lowercase;
     -webkit-font-smoothing: antialiased;
 }
 @media (max-width: 640px) {
     #ddesc h1 {
-        font-size: 2.8rem;
+        font-size: 2.25rem;
     }
 }
 @media (min-width: 992px) {
@@ -404,6 +395,49 @@ h2 {
 }
 .iico:hover {
     transform: scale(1.1);
+}
+@media (max-width: 991px) {
+    #dhead .row {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 18px;
+    }
+    #dpic {
+      flex: 0 0 auto;
+      text-align: left;
+    }
+    #dpic img {
+      width: 92px;
+      height: 92px;
+    }
+    #ddesc {
+      flex: 1 1 0;
+      min-width: 0;
+      padding-top: 0;
+      padding-left: 0;
+      text-align: left;
+    }
+    #ddesc h1 {
+      font-size: 2.35rem;
+      line-height: 1.02;
+      margin-bottom: 4px;
+    }
+    #ddesc h1 .name-last {
+      display: block;
+    }
+    #ddesc h2 {
+      margin-bottom: 10px;
+    }
+    #dico {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    #dhead .iico {
+      width: 30px;
+      height: 30px;
+    }
 }
 /* Brand Colors on Hover/Active */
 #link-twitter:hover .iico, #link-twitter:active .iico {
@@ -512,20 +546,15 @@ hr {
 }
 .ctitle {
     font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 2.7rem;
-    font-weight: 400;
-    letter-spacing: -0.03em;
+    font-style: normal;
+    font-size: 1.85rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
     color: var(--text-color);
-    margin-bottom: 22px;
+    margin-bottom: 20px;
     margin-top: 44px;
     -webkit-font-smoothing: antialiased;
     text-rendering: geometricPrecision;
-    /* Subtle gradient shimmer on section titles */
-    background: linear-gradient(135deg, var(--text-color) 60%, var(--accent-color) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
 }
 #featured-talks .row {
     grid-column-gap: 10px;
@@ -854,8 +883,8 @@ hr {
 }
 .blog-post-custom h3 {
     margin: 0;
-    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
-    font-weight: normal;
+    font-family: var(--font-serif);
+    font-weight: 700;
     font-style: normal;
 }
 .blog-post-custom h3 a {
@@ -906,7 +935,7 @@ hr {
     pointer-events: auto;
 }
 .header-logo {
-    font-family: var(--font-serif);
+    font-family: var(--font-name);
     font-size: 24px;
     font-weight: 400;
     font-style: italic;
@@ -965,11 +994,11 @@ main:not(.hero), .post-container, .blog-container {
 }
 .blog-title {
     font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 3rem;
-    font-weight: 400;
+    font-style: normal;
+    font-size: 2.4rem;
+    font-weight: 700;
     margin-bottom: 10px;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.01em;
 }
 .blog-subtitle {
     color: var(--text-muted);
@@ -989,8 +1018,8 @@ main:not(.hero), .post-container, .blog-container {
 .blog-post h2 {
     margin: 0;
     font-family: var(--font-serif);
-    font-weight: 400;
-    font-size: 1.5rem;
+    font-weight: 700;
+    font-size: 1.45rem;
 }
 .blog-post a {
     text-decoration: none;
