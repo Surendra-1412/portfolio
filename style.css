@@ -1,37 +1,34 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
-@import url('https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css');
-
 :root {
-    --font-serif: 'Computer Modern Serif', 'Latin Modern Roman', Georgia, serif;
-    --font-sans: 'Computer Modern Serif', 'Latin Modern Roman', Georgia, serif;
-    --font-display: 'Computer Modern Serif', 'Latin Modern Roman', Georgia, serif;
-    --font-mono: 'Computer Modern Typewriter', 'SF Mono', ui-monospace, Monaco, monospace;
-    --font-name: 'Instrument Serif', Georgia, serif;
+    --font-serif: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-display: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --font-name: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 
-    /* Light mode — warm archival creamish paper theme */
-    --bg-color: #fbf9f3;
-    --bg-deep: #fbf9f3;
-    --bg-section-color: #fbf9f3;
-    --text-color: #1c1917;
-    --text-muted: #57534e;
-    --text-italic: #78716c;
-    --accent-color: #2563eb;
-    --accent-glow: rgba(37, 99, 235, 0.12);
-    --border-color: rgba(28, 25, 23, 0.09);
-    --border-subtle: rgba(28, 25, 23, 0.05);
-    --timeline-line: #d6d3cd;
-    --card-bg: #fffdf8;
-    --card-border: rgba(28, 25, 23, 0.09);
+    /* Light mode — clean minimalist editorial style matching sigilwen.ca */
+    --bg-color: #ffffff;
+    --bg-deep: #ffffff;
+    --bg-section-color: #ffffff;
+    --text-color: #222222;
+    --text-muted: #666666;
+    --text-italic: #666666;
+    --accent-color: #0645ad;
+    --accent-glow: rgba(6, 69, 173, 0.12);
+    --border-color: #dddddd;
+    --border-subtle: #eeeeee;
+    --timeline-line: #dddddd;
+    --card-bg: #ffffff;
+    --card-border: #dddddd;
     --card-glow: rgba(0, 0, 0, 0.04);
-    --pub-venue-color: #2563eb;
-    --hr-gradient-start: rgba(28, 25, 23, 0);
-    --hr-gradient-mid: rgba(28, 25, 23, 0.12);
-    --hr-gradient-end: rgba(28, 25, 23, 0);
-    --toggle-bg: #f5f1e8;
-    --toggle-color: #1c1917;
-    --toggle-hover-bg: #ede7da;
-    --link-color: #57534e;
-    /* Aurora blobs for light mode — clean cream paper (no blue hue or tints) */
+    --pub-venue-color: #0645ad;
+    --hr-gradient-start: rgba(0, 0, 0, 0);
+    --hr-gradient-mid: #dddddd;
+    --hr-gradient-end: rgba(0, 0, 0, 0);
+    --toggle-bg: #f5f5f5;
+    --toggle-color: #222222;
+    --toggle-hover-bg: #eaeaea;
+    --link-color: #666666;
+    /* No colored blobs in light mode */
     --blob-1-color: transparent;
     --blob-2-color: transparent;
     --blob-3-color: transparent;
@@ -115,9 +112,9 @@ body {
     transition: background-color 0.8s ease;
 }
 
-/* In light / white mode, force a clean creamish paper background with zero blue hue or colored blobs */
+/* In light mode, force a clean plain white background matching sigilwen.ca */
 :root:not([data-theme="dark"]) .bg-canvas {
-    background: #fbf9f3 !important;
+    background: #ffffff !important;
 }
 
 :root:not([data-theme="dark"]) .bg-blob {
@@ -336,32 +333,31 @@ h2 {
     -webkit-font-smoothing: antialiased;
 }
 #ddesc h1 {
-    font-family: 'Instrument Serif', Georgia, serif;
-    font-style: italic;
-    font-size: 3.8rem;
-    font-weight: 400;
+    font-family: var(--font-sans);
+    font-style: normal;
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
     letter-spacing: -0.035em;
-    line-height: 0.98;
-    margin-bottom: 8px;
+    line-height: 1.1;
+    margin-bottom: 6px;
     color: var(--text-color);
-    /* Crisp, HD headline */
     -webkit-font-smoothing: antialiased;
-    text-rendering: geometricPrecision;
+    text-rendering: optimizeLegibility;
 }
 #ddesc h2 {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-style: normal;
     color: var(--text-muted);
     font-size: 16px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
     font-weight: 400;
-    letter-spacing: 0.04em;
+    letter-spacing: 0;
     text-transform: lowercase;
     -webkit-font-smoothing: antialiased;
 }
 @media (max-width: 640px) {
     #ddesc h1 {
-        font-size: 2.25rem;
+        font-size: 1.95rem;
     }
 }
 @media (min-width: 992px) {
@@ -370,52 +366,63 @@ h2 {
     }
 }
 #dpic img {
-    width: 244px;
-    height: 244px;
+    width: 160px;
+    height: 190px;
     object-fit: cover;
-    border-radius: 50%;
-    border: 2px solid rgba(200, 45, 45, 0.55);
-    box-shadow:
-        0 0 0 6px rgba(210, 45, 45, 0.22),
-        0 8px 32px rgba(0,0,0,0.14),
-        0 2px 8px rgba(0,0,0,0.08);
-    transition: box-shadow 0.4s ease, transform 0.4s ease;
+    border-radius: 6px;
+    border: 1px solid var(--card-border);
+    box-shadow: none;
+    transition: transform 0.3s ease, border-color 0.3s ease;
 }
 #dpic img:hover {
-    transform: scale(1.025);
-    box-shadow:
-        0 0 0 8px rgba(210, 45, 45, 0.32),
-        0 16px 48px rgba(0,0,0,0.18),
-        0 4px 12px rgba(0,0,0,0.10);
+    transform: scale(1.02);
+    border-color: var(--text-muted);
+    box-shadow: none;
 }
 .iico {
-    width: 40px;
-    height: 40px;
+    width: 32px;
+    height: 32px;
     color: var(--link-color);
     transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
 }
 .iico:hover {
     transform: scale(1.1);
 }
+.mobile-latest-blog {
+    display: none;
+}
 @media (max-width: 991px) {
+    .mobile-latest-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--accent-color);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin-bottom: 18px;
+      max-width: calc(100% - 52px);
+      line-height: 1.35;
+    }
     #dhead {
-      padding-top: 52px;
+      padding-top: 20px;
     }
     #dhead .row {
       display: flex !important;
       flex-direction: row;
       flex-wrap: nowrap;
       align-items: center;
-      justify-content: center;
-      gap: 20px;
+      justify-content: flex-start;
+      gap: 18px;
     }
     #dpic {
       flex: 0 0 auto;
       text-align: left;
     }
     #dpic img {
-      width: 96px;
-      height: 96px;
+      width: 92px;
+      height: 108px;
+      border-radius: 4px;
       display: block;
     }
     #ddesc {
@@ -426,11 +433,11 @@ h2 {
       text-align: left;
     }
     #ddesc h1 {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-style: italic;
-      font-weight: 400;
-      font-size: 2.5rem;
-      line-height: 0.96;
+      font-family: var(--font-sans);
+      font-style: normal;
+      font-weight: 700;
+      font-size: 1.9rem;
+      line-height: 1.05;
       margin-bottom: 4px;
     }
     #ddesc h1 .name-last {
@@ -444,11 +451,11 @@ h2 {
       display: flex;
       align-items: center;
       justify-content: flex-start !important;
-      gap: 8px;
+      gap: 10px;
     }
     #dhead .iico {
-      width: 26px;
-      height: 26px;
+      width: 24px;
+      height: 24px;
     }
 }
 /* Brand Colors on Hover/Active */
@@ -557,16 +564,16 @@ hr {
     padding: 0;
 }
 .ctitle {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-style: normal;
-    font-size: 1.85rem;
+    font-size: 1.25rem;
     font-weight: 700;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.02em;
     color: var(--text-color);
-    margin-bottom: 20px;
-    margin-top: 44px;
+    margin-bottom: 14px;
+    margin-top: 40px;
     -webkit-font-smoothing: antialiased;
-    text-rendering: geometricPrecision;
+    text-rendering: optimizeLegibility;
 }
 #featured-talks .row {
     grid-column-gap: 10px;
@@ -947,10 +954,10 @@ hr {
     pointer-events: auto;
 }
 .header-logo {
-    font-family: var(--font-name);
-    font-size: 24px;
-    font-weight: 400;
-    font-style: italic;
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 700;
+    font-style: normal;
     color: var(--text-color);
     text-decoration: none;
     letter-spacing: -0.02em;

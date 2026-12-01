@@ -4,10 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Surendra Reddy | Portfolio</title>
-    <!-- Import Google Fonts & LaTeX Computer Modern Web Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css">
-    <link rel="stylesheet" type="text/css" href="style.css?v=1.6">
+    <link rel="stylesheet" type="text/css" href="style.css?v=1.7">
     <script>
       // Always default to light (creamish) mode unless the user explicitly toggled theme
       (function() {
@@ -28,6 +25,7 @@
     </div>
 
     <div id="dhead" class="container">
+      <a href="blog/?post=the-largest-crypto-theft" id="mobile-latest-blog-link" class="mobile-latest-blog">Read my latest blog: The Largest Crypto Theft (my take) &rarr;</a>
       <!-- Dark/Light Theme Toggle Switch -->
       <div class="theme-toggle-container">
         <button id="theme-toggle" aria-label="Toggle dark/light mode">
@@ -219,6 +217,12 @@
             return;
           }
           listContainer.innerHTML = '';
+          // Update mobile latest blog banner dynamically
+          const latestBanner = document.getElementById('mobile-latest-blog-link');
+          if (latestBanner && posts[0]) {
+            latestBanner.href = `blog/?post=${posts[0].id}`;
+            latestBanner.innerHTML = `Read my latest blog: ${posts[0].title} &rarr;`;
+          }
           // Display up to 5 posts
           posts.slice(0, 5).forEach(post => {
             const article = document.createElement('article');
