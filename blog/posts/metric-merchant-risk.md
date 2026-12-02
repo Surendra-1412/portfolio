@@ -158,8 +158,6 @@ That architecture needs governance from the beginning:
 - **Independent audits:** test security, access, model performance and analyst decisions.
 - **Merchant dispute handling:** provide a route to challenge inaccurate information, especially where an assessment may affect access to payment services.
 
-![Proposed operating model, governance safeguards, and implementation roadmap](/blog/assets/metric-governance-roadmap.jpg)
-
 ## Where the DPDP Act fits
 
 India's **Digital Personal Data Protection (DPDP) Act, 2023** is relevant whenever Metric or a participating provider processes digital personal data. Not every piece of company or merchant information is personal data; information relating to an identifiable individual — for example, a sole proprietor — may be.
@@ -173,18 +171,6 @@ The legal roles also need to be mapped for each data flow. Metric might act as a
 Consent is not a shortcut around purpose limitation, security, accuracy, retention, individual rights or other applicable obligations. Nor does a provider's permission to use information for its own fraud controls automatically authorise disclosure to Metric for every independent purpose. The proposed model would need legal review, data-flow mapping and appropriately designed agreements before a live deployment.
 
 The Act and the DPDP Rules have phased commencement. The implementation plan should therefore be checked against the provisions in force at the time of launch and designed for the full framework, rather than assuming every provision commenced on the same date.
-
-## A practical path to building it
-
-The original proposal outlined a staged implementation:
-
-1. **Build with synthetic merchant and UPI datasets.** Establish the data model, entity resolution and baseline features without using real merchant personal data.
-2. **Develop the scoring prototype.** Test MRI and TRI separately and make every score explainable through contributing signals.
-3. **Build the analyst workspace and fail-safes.** Add evidence provenance, review decisions, audit trails and correction workflows.
-4. **Run a controlled pilot with an authorised partner.** Define permitted data, purpose, access, retention and evaluation criteria before processing live information.
-5. **Validate, calibrate and expand.** Measure false positives, missed cases, review time, fairness across merchant categories and the quality of confirmed findings before scaling.
-
-The concept is not a claim of an existing partnership, regulatory approval or production deployment. The scores and weights are proposals that would need real-world validation.
 
 ## The idea in one sentence
 
