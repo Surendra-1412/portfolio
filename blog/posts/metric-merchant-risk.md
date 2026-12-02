@@ -6,20 +6,30 @@ description: Building Metric, a shared merchant and transaction intelligence lay
 
 # The Baker That Takes Bets: Building a Shared Intelligence Layer for Merchant Risk
 
-*An idea for making merchant fraud harder to repeat across a fragmented payments ecosystem.*
+*A proposed zero-to-one idea: a shared intelligence layer for a fragmented payments ecosystem.*
 
 <video controls playsinline preload="metadata" poster="/blog/assets/metric-bakery-example.jpg" aria-label="The Baker That Takes Bets video walkthrough" style="display: block; width: 100%; height: auto; margin: 32px 0; border: 1px solid var(--border-color); border-radius: 12px; background: #000;">
   <source src="/blog/assets/metric-baker-walkthrough.mp4" type="video/mp4">
   Your browser does not support embedded video. <a href="/blog/assets/metric-baker-walkthrough.mp4">Download the video</a>.
 </video>
 
-A bakery registers with a payment provider. Its documents say it sells bread, cakes and pastries. Its website looks ordinary. Its onboarding information appears consistent.
+A bakery says it sells bread, cakes and pastries. Its paperwork looks right. Then ingredient purchases double while sales stay flat.
 
-Then its activity starts telling a different story: procurement, sales, refunds or transaction patterns no longer fit the business it declared. Perhaps there is a legitimate explanation — a seasonal spike, a new supplier or an expansion. Perhaps there is not.
+Is it fraud? Not necessarily. The bakery may be preparing for a festival, changing suppliers or growing. The mismatch is not a verdict. It is a question that deserves context.
 
-A payment provider can investigate what it sees. But it may not see the wider pattern: the same operators, beneficiaries or connected businesses appearing elsewhere in the payment ecosystem.
+A payment provider can investigate what it sees. But it may not see the same operators, beneficiaries or connected businesses appearing elsewhere in the payment ecosystem.
 
 That is the gap **Metric** was designed to explore.
+
+## Why this could be a zero-to-one idea
+
+In *Zero to One*, Peter Thiel distinguishes between scaling what already exists and creating something genuinely new. In shorthand, 1→n spreads an existing model; 0→1 creates a new possibility.
+
+Most risk tools help one institution examine the information it already has. Metric asks a different question: could payment providers, through an independent and carefully governed layer, connect permitted signals to reveal patterns no single provider can see alone?
+
+That would be more than a better fraud dashboard. It could be a new layer of shared merchant intelligence. If built well, each participant's reliable, authorised contribution could make the network more useful to the others. That network effect is why the idea could become important infrastructure for financial trust.
+
+The word *could* matters. This is a proposal, not a deployed service. No provider partnerships, approvals or real-world performance are claimed. Its promise depends on proving that wider context can improve decisions while protecting accuracy, privacy, fairness and due process.
 
 ![Concept poster for The Baker That Takes Bets, showing the proposed Metric intelligence network and risk model](/blog/assets/metric-baker-poster.png)
 
@@ -113,13 +123,11 @@ Suppose a bakery declares that it procures around **500 kg of dough ingredients 
 
 That difference is a signal, not a conclusion. The business may have expanded, stocked up ahead of a festival or changed suppliers. Metric should flag the inconsistency, gather the relevant evidence and send it for review.
 
-The proposed comparison can be expressed as:
+The comparison, in plain text:
 
-\[
-X - \Delta \leq \text{Actual behaviour} \leq X + \Delta
-\]
+`X - Δ ≤ actual behaviour ≤ X + Δ`
 
-Here, **X** is the expected range for the business and **Δ** is the acceptable deviation. In a real system, the range would need to account for business category, seasonality, growth, location and the merchant's own operating history.
+**X** is the expected level of activity; **Δ** is the acceptable deviation on either side. If observed activity falls outside this range, the system flags it for review. It does not declare fraud. In practice, the expected range would need to account for business category, seasonality, growth, location and the merchant's own operating history.
 
 ![Illustrative bakery example comparing declared procurement with observed activity](/blog/assets/metric-bakery-example.jpg)
 
