@@ -8,9 +8,10 @@ description: Building Metric, a shared merchant and transaction intelligence lay
 
 *An idea for making merchant fraud harder to repeat across a fragmented payments ecosystem.*
 
-<div role="note" aria-label="Video placeholder" style="aspect-ratio: 16 / 9; margin: 32px 0; border: 1px dashed var(--border-color); border-radius: 12px; background: var(--bg-section-color); display: grid; place-items: center; padding: 24px; text-align: center;">
-  <p><strong>Video walkthrough coming soon</strong><br>Replace this space with the YouTube embed when the video is live.</p>
-</div>
+<video controls playsinline preload="metadata" poster="/blog/assets/metric-bakery-example.jpg" aria-label="The Baker That Takes Bets video walkthrough" style="display: block; width: 100%; height: auto; margin: 32px 0; border: 1px solid var(--border-color); border-radius: 12px; background: #000;">
+  <source src="/blog/assets/metric-baker-walkthrough.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="/blog/assets/metric-baker-walkthrough.mp4">Download the video</a>.
+</video>
 
 A bakery registers with a payment provider. Its documents say it sells bread, cakes and pastries. Its website looks ordinary. Its onboarding information appears consistent.
 
