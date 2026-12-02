@@ -1,5 +1,11 @@
 [
   {
+    "id": "metric-merchant-risk",
+    "title": "The Baker That Takes Bets",
+    "date": "December 2, 2026",
+    "description": "Building Metric, a shared merchant and transaction intelligence layer for fraud prevention across a fragmented payments ecosystem."
+  },
+  {
     "id": "the-largest-crypto-theft",
     "title": "The Largest Crypto Theft (my take)",
     "date": "November 29, 2026",

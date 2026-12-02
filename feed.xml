@@ -6,7 +6,14 @@
     <description>Thoughts about programming, robotics, and whatever else is on my mind</description>
     <language>en-us</language>
     <atom:link href="https://surendrareddy.in/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 18:28:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:30:46 +0530</lastBuildDate>
+    <item>
+      <title>The Baker That Takes Bets</title>
+      <link>https://surendrareddy.in/blog/view.html?post=metric-merchant-risk</link>
+      <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=metric-merchant-risk</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0530</pubDate>
+      <description><![CDATA[Building Metric, a shared merchant and transaction intelligence layer for fraud prevention across a fragmented payments ecosystem.]]></description>
+    </item>
     <item>
       <title>The Largest Crypto Theft (my take)</title>
       <link>https://surendrareddy.in/blog/?post=the-largest-crypto-theft</link>
