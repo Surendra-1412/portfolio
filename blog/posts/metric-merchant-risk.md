@@ -4,7 +4,7 @@ date: December 2, 2026
 description: Building Metric, a shared merchant and transaction intelligence layer for fraud prevention across a fragmented payments ecosystem.
 ---
 
-# The Baker That Takes Bets: Building a Shared Intelligence Layer for Merchant Risk
+# Building a Shared Intelligence Layer for Merchant Risk
 
 *A proposed zero-to-one idea: a shared intelligence layer for a fragmented payments ecosystem.*
 
