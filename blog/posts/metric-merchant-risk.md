@@ -8,6 +8,8 @@ description: Building Metric, a shared merchant and transaction intelligence lay
 
 *A proposed zero-to-one idea: a shared intelligence layer for a fragmented payments ecosystem.*
 
+<p style="text-align: center; margin: 24px 0 -18px; color: var(--text-muted); font-size: 14px;"><em>Video note: Not in the mood to read the whole post? Press play for the quick version :)</em></p>
+
 <video controls playsinline preload="metadata" poster="/blog/assets/metric-bakery-example.jpg" aria-label="The Baker That Takes Bets video walkthrough" style="display: block; width: 100%; height: auto; margin: 32px 0; border: 1px solid var(--border-color); border-radius: 12px; background: #000;">
   <source src="/blog/assets/metric-baker-walkthrough.mp4" type="video/mp4">
   Your browser does not support embedded video. <a href="/blog/assets/metric-baker-walkthrough.mp4">Download the video</a>.
