@@ -13,6 +13,8 @@ description: Building Metric, a shared merchant and transaction intelligence lay
   Your browser does not support embedded video. <a href="/blog/assets/metric-baker-walkthrough.mp4">Download the video</a>.
 </video>
 
+<p style="text-align: center; margin: -18px 0 32px; color: var(--text-muted); font-size: 14px;"><em>Sorry for the slop. This video was assembled by my Hermes agent.</em></p>
+
 A bakery says it sells bread, cakes and pastries. Its paperwork looks right. Then ingredient purchases double while sales stay flat.
 
 Is it fraud? Not necessarily. The bakery may be preparing for a festival, changing suppliers or growing. The mismatch is not a verdict. It is a question that deserves context.
@@ -81,7 +83,7 @@ The **TRI** assesses an individual transaction or beneficiary. A merchant may be
 
 These are **proposed starting weights**, not validated production parameters. They would need to be tested against representative data, calibrated for different merchant categories and monitored for bias and drift. On this scale, a higher score means more observed risk. It is not a probability of fraud and should never be presented as proof of wrongdoing.
 
-![Proposed Merchant Risk Index and Transaction Risk Index components and weights](/blog/assets/metric-risk-indices.jpg)
+![Proposed Merchant Risk Index and Transaction Risk Index components and weights](/blog/assets/metric-risk-indices-high-quality.png)
 
 *The deck's proposed MRI and TRI weights are starting points for validation, not production-calibrated settings.*
 
@@ -129,7 +131,7 @@ The comparison, in plain text:
 
 **X** is the expected level of activity; **Δ** is the acceptable deviation on either side. If observed activity falls outside this range, the system flags it for review. It does not declare fraud. In practice, the expected range would need to account for business category, seasonality, growth, location and the merchant's own operating history.
 
-![Illustrative bakery example comparing declared procurement with observed activity](/blog/assets/metric-bakery-example.jpg)
+![Illustrative bakery example comparing declared procurement with observed activity](/blog/assets/metric-bakery-example-high-quality.png)
 
 ## Automation detects. Analysts verify.
 

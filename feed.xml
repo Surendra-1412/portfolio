@@ -8,6 +8,13 @@
     <atom:link href="https://surendrareddy.in/feed.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Wed, 02 Dec 2026 22:30:46 +0530</lastBuildDate>
     <item>
+      <title>Building a Zero to One Product for the Follow the Money Challenge</title>
+      <link>https://surendrareddy.in/blog/view.html?post=follow-the-money</link>
+      <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=follow-the-money</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0530</pubDate>
+      <description><![CDATA[My experience building a shared merchant risk system for payment providers for the Follow the Money innovation challenge at IIM Bangalore.]]></description>
+    </item>
+    <item>
       <title>The Baker That Takes Bets</title>
       <link>https://surendrareddy.in/blog/view.html?post=metric-merchant-risk</link>
       <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=metric-merchant-risk</guid>
@@ -16,15 +23,22 @@
     </item>
     <item>
       <title>The Largest Crypto Theft (my take)</title>
-      <link>https://surendrareddy.in/blog/?post=the-largest-crypto-theft</link>
-      <guid isPermaLink="true">https://surendrareddy.in/blog/?post=the-largest-crypto-theft</guid>
+      <link>https://surendrareddy.in/blog/view.html?post=binance-p2p-scam</link>
+      <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=binance-p2p-scam</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0530</pubDate>
-      <description><![CDATA[Blockchain intelligence firm TRM Labs traced about $6.36 billion leaving Binance wallets across ten blockchains, most of it in roughly 20 minutes.]]></description>
+      <description><![CDATA[In the 15th century, Johannes Gutenberg introduced movable type and broke the scribes' ancient monopoly on the written word. Five centuries later, TCP/IP protocols dismantled information silos, transforming human communication from a permissioned state broadcast into open digital packets. In...]]></description>
+    </item>
+    <item>
+      <title>The Largest Crypto Theft (my take)</title>
+      <link>https://surendrareddy.in/blog/view.html?post=the-largest-crypto-theft</link>
+      <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=the-largest-crypto-theft</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0530</pubDate>
+      <description><![CDATA[In the 15th century, Johannes Gutenberg introduced movable type and broke the scribes' ancient monopoly on the written word. Five centuries later, TCP/IP protocols dismantled information silos, transforming human communication from a permissioned state broadcast into open digital packets. In...]]></description>
     </item>
     <item>
       <title>Disaster Management UAV</title>
-      <link>https://surendrareddy.in/blog/?post=disaster-uav</link>
-      <guid isPermaLink="true">https://surendrareddy.in/blog/?post=disaster-uav</guid>
+      <link>https://surendrareddy.in/blog/view.html?post=disaster-uav</link>
+      <guid isPermaLink="true">https://surendrareddy.in/blog/view.html?post=disaster-uav</guid>
       <pubDate>Fri, 20 Mar 2026 00:00:00 +0530</pubDate>
       <description><![CDATA[As project lead, I directed the development of a highstability hexacopter for environmental intelligence in hazardous zones. Created for our Design Realisation Practice, the drone integrates a carbonfiber frame, a Pixhawk 4 autopilot, and an ESP32 sensor node to monitor...]]></description>
     </item>
