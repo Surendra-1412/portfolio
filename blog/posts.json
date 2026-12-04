@@ -1,21 +1,9 @@
 [
   {
-    "id": "follow-the-money",
-    "title": "Building a Zero to One Product for the Follow the Money Challenge",
-    "date": "December 2, 2026",
-    "description": "My experience building a shared merchant risk system for payment providers for the Follow the Money innovation challenge at IIM Bangalore."
-  },
-  {
     "id": "metric-merchant-risk",
     "title": "The Baker That Takes Bets",
     "date": "December 2, 2026",
     "description": "Building Metric, a shared merchant and transaction intelligence layer for fraud prevention across a fragmented payments ecosystem."
-  },
-  {
-    "id": "binance-p2p-scam",
-    "title": "The Largest Crypto Theft (my take)",
-    "date": "November 29, 2026",
-    "description": "In the 15th century, Johannes Gutenberg introduced movable type and broke the scribes' ancient monopoly on the written word. Five centuries later, TCP/IP protocols dismantled information silos, transforming human communication from a permissioned state broadcast into open digital packets. In..."
   },
   {
     "id": "the-largest-crypto-theft",
